@@ -26,8 +26,8 @@
 
 <p align="center">
   <!-- profile-metrics:start -->
-  363,333 public source lines · ~99,000 private source lines · 1,055 public files · 6 public repos
+  368,871 public source lines · ~99,000 private source lines · 1,073 public files · 6 public repos
   <br />
-  <sub>PUBLIC LANGUAGES · Python 48.1 · Rust 26.6 · Go 9.8 · Kotlin 5.8 · JavaScript 2.3 · C 2.0 · PowerShell 1.8</sub>
+  <sub>PUBLIC LANGUAGES · Python 48.2 · Rust 26.3 · Go 10.3 · Kotlin 5.7 · JavaScript 2.2 · C 2.0 · PowerShell 1.8</sub>
   <!-- profile-metrics:end -->
 </p>
